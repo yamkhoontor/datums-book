@@ -1,6 +1,6 @@
 # Datums, Coordinate Systems and Map Projections
 
-**A Practical Guide for Surveyors and Engineers, with SVY21 Worked Examples**
+**A Practical Guide for Surveyors and Engineers, with Worked Examples and Apps**
 by Yam Khoon Tor
 
 This repository holds the companion browser apps of the book.
